@@ -12,3 +12,4 @@ Soy Arianna y mi comida favorita son los filetes empanados.
 
 Soy Paula y mi comida favorita el el teokkbokki
 - MI serie favorita es Erase una vez.
+Soy Paula y mi serie favorita es Orange is the new Black
