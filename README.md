@@ -11,3 +11,4 @@ Soy Arianna y mi comida favorita son los filetes empanados.
 # equipo_AMP_PDM
 
 Soy Paula y mi comida favorita el el teokkbokki
+- MI serie favorita es Erase una vez.
